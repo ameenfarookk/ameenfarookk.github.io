@@ -2,80 +2,142 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>About · [Your Name]</title>
-  <meta name="description" content="About [Your Name]: background, education and skills.">
+  <meta name="description" content="About [Your Name]: background, journey, highlights and skills.">
+  <meta name="theme-color" content="#060608">
+  <script>(function(){var d=document.documentElement,t=null;d.classList.add("js");try{t=localStorage.getItem("theme")}catch(e){}d.setAttribute("data-theme",t||"dark")})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html">[Your Name]</a>
-      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
-      <nav id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="contact.html">Contact</a>
-        <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="island">
+    <a class="brand" href="index.html"><span class="logo">YN</span><span>[Your Name]</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav id="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a class="cta" href="contact.html">Let's talk</a>
+      <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
+    </nav>
   </header>
 
-  <main>
+  <main id="main">
+    <div class="container page-hero">
+      <p class="eyebrow reveal">About</p>
+      <h1 class="reveal" style="--d:.08s">A bit about <span class="gradient-text">myself</span></h1>
+    </div>
+
+    <!-- BIO -->
     <section>
-      <div class="container two-col">
-        <div class="avatar" role="img" aria-label="Profile photo placeholder">Your photo</div>
-        <div>
-          <p class="eyebrow">About me</p>
-          <h2>A bit about myself</h2>
-          <p>Write two or three short paragraphs here. Say who you are, where you study, what you are passionate about, and what you hope to achieve.</p>
-          <p>Mention what makes you different: a hobby, a cause you care about, or a skill you are proud of.</p>
+      <div class="container split">
+        <!-- Replace the text inside with: <img src="photo.jpg" alt="Photo of [Your Name]"> -->
+        <div class="portrait reveal" role="img" aria-label="Profile photo placeholder">Your photo</div>
+        <div class="reveal" style="--d:.1s">
+          <p class="lead">Write a strong opening: who you are and what drives you, in two sentences.</p>
+          <p>Add a second paragraph about where you study, what you are learning, and the kind of work you enjoy. Mention a cause, hobby or skill that makes you different.</p>
+          <p><strong style="color:var(--text)">My mission:</strong> one sentence about what you want to achieve in the next few years.</p>
           <div class="btn-row">
             <a class="btn primary" href="contact.html">Let's talk</a>
+            <a class="btn" href="#" download>Download CV</a>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- STATS -->
     <section>
       <div class="container">
-        <p class="eyebrow">Skills</p>
-        <h2>What I can do</h2>
-        <ul class="chips">
-          <li>Communication</li>
-          <li>Teamwork</li>
-          <li>HTML &amp; CSS</li>
-          <li>Microsoft Excel</li>
-          <li>Public speaking</li>
-          <li>Add your own</li>
+        <div class="stat-grid">
+          <div class="card stat reveal"><strong data-count="3.92" data-decimals="2">3.92</strong><span>CGPA</span></div>
+          <div class="card stat reveal" style="--d:.08s"><strong data-count="4">4</strong><span>Dean's List semesters</span></div>
+          <div class="card stat reveal" style="--d:.16s"><strong data-count="10" data-suffix="+">10+</strong><span>Events joined</span></div>
+          <div class="card stat reveal" style="--d:.24s"><strong data-count="3">3</strong><span>Teams led</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Highlights</p>
+          <h2>What I'm proud of</h2>
+        </div>
+        <div class="grid">
+          <article class="card reveal"><span class="chip">Academic</span><h3>Highlight one</h3><p>A short line about an academic achievement and what it means to you.</p></article>
+          <article class="card reveal" style="--d:.1s"><span class="chip">Leadership</span><h3>Highlight two</h3><p>A short line about a leadership role or a team you led.</p></article>
+          <article class="card reveal" style="--d:.2s"><span class="chip">Impact</span><h3>Highlight three</h3><p>A short line about something you did that helped other people.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section>
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">Journey</p>
+          <h2>My path so far</h2>
+          <p>The key steps that brought me here.</p>
+        </div>
+        <ul class="timeline">
+          <li class="reveal"><span class="when">2025 – Present</span><h3>[Your Programme], [Your University]</h3><p>What you are studying and one thing you have achieved.</p></li>
+          <li class="reveal"><span class="when">2023 – 2024</span><h3>[Previous School or Programme]</h3><p>What you did there and what you learned.</p></li>
+          <li class="reveal"><span class="when">2022</span><h3>A turning point</h3><p>An event or decision that shaped your direction.</p></li>
         </ul>
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section>
       <div class="container">
-        <p class="eyebrow">Education</p>
-        <h2>My journey so far</h2>
-        <ul class="timeline">
-          <li>
-            <span class="when">2025 – Present</span>
-            <h3>[Your Programme], [Your University]</h3>
-            <p>Short note about your studies, results, or focus area.</p>
-          </li>
-          <li>
-            <span class="when">2023 – 2024</span>
-            <h3>[Previous School or Programme]</h3>
-            <p>Short note about what you did or achieved there.</p>
-          </li>
-        </ul>
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>What I can do</h2>
+          <p>Be honest with the levels. Edit the percentage in each <code>--lv</code> value.</p>
+        </div>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>Technical</h3>
+            <div class="skill"><div class="skill-top"><span>HTML &amp; CSS</span><span>4/5</span></div><div class="bar"><span style="--lv:80%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>JavaScript</span><span>3/5</span></div><div class="bar"><span style="--lv:60%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>Microsoft Excel</span><span>4/5</span></div><div class="bar"><span style="--lv:80%"></span></div></div>
+          </article>
+          <article class="card reveal" style="--d:.1s">
+            <h3>Creative</h3>
+            <div class="skill"><div class="skill-top"><span>Canva design</span><span>5/5</span></div><div class="bar"><span style="--lv:95%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>Video editing</span><span>3/5</span></div><div class="bar"><span style="--lv:60%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>Storytelling</span><span>4/5</span></div><div class="bar"><span style="--lv:80%"></span></div></div>
+          </article>
+          <article class="card reveal" style="--d:.2s">
+            <h3>People</h3>
+            <div class="skill"><div class="skill-top"><span>Public speaking</span><span>4/5</span></div><div class="bar"><span style="--lv:85%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>Team leadership</span><span>4/5</span></div><div class="bar"><span style="--lv:80%"></span></div></div>
+            <div class="skill"><div class="skill-top"><span>Project management</span><span>3/5</span></div><div class="bar"><span style="--lv:65%"></span></div></div>
+          </article>
+        </div>
+        <div class="reveal" style="margin-top:2rem">
+          <h3>Certifications</h3>
+          <ul class="chips"><li>Certificate name · Year</li><li>Certificate name · Year</li><li>Add yours</li></ul>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container"><p>© 2026 [Your Name]. Built with HTML, CSS and JavaScript.</p></div>
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© <span data-year>2026</span> [Your Name]. Built with HTML, CSS and JavaScript.</p>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
