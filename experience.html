@@ -2,76 +2,121 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Experience · [Your Name]</title>
-  <meta name="description" content="Experience, leadership and awards of [Your Name].">
+  <meta name="description" content="Experience, leadership, awards and impact of [Your Name].">
+  <meta name="theme-color" content="#060608">
+  <script>(function(){var d=document.documentElement,t=null;d.classList.add("js");try{t=localStorage.getItem("theme")}catch(e){}d.setAttribute("data-theme",t||"dark")})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html">[Your Name]</a>
-      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
-      <nav id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="contact.html">Contact</a>
-        <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="island">
+    <a class="brand" href="index.html"><span class="logo">YN</span><span>[Your Name]</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav id="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a class="cta" href="contact.html">Let's talk</a>
+      <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
+    </nav>
   </header>
 
-  <main>
+  <main id="main">
+    <div class="container page-hero">
+      <p class="eyebrow reveal">Experience</p>
+      <h1 class="reveal" style="--d:.08s">Where I've <span class="gradient-text">led and learned</span></h1>
+    </div>
+
+    <!-- ROLES -->
     <section>
       <div class="container">
-        <p class="eyebrow">Experience</p>
-        <h2>Leadership &amp; activities</h2>
-        <ul class="timeline">
-          <li>
-            <span class="when">2025 – Present</span>
-            <h3>Role title, Organisation</h3>
-            <p>What you did, who you worked with, and one result you can point to (a number helps).</p>
-          </li>
-          <li>
-            <span class="when">2024</span>
-            <h3>Role title, Organisation</h3>
-            <p>What you did, who you worked with, and one result you can point to.</p>
-          </li>
-          <li>
-            <span class="when">2023</span>
-            <h3>Role title, Organisation</h3>
-            <p>What you did, who you worked with, and one result you can point to.</p>
-          </li>
-        </ul>
+        <article class="card role reveal">
+          <div class="avatar-sm">AB</div>
+          <div>
+            <h3>Role title</h3>
+            <p class="org">Organisation · 2025 – Present</p>
+            <ul>
+              <li>What you did, with one result you can point to.</li>
+              <li>Who you worked with or led.</li>
+            </ul>
+            <ul class="tags"><li>Leadership</li><li>Planning</li></ul>
+          </div>
+        </article>
+        <article class="card role reveal" style="--d:.08s">
+          <div class="avatar-sm">CD</div>
+          <div>
+            <h3>Role title</h3>
+            <p class="org">Organisation · 2024</p>
+            <ul>
+              <li>What you did, with one result you can point to.</li>
+              <li>A skill you gained.</li>
+            </ul>
+            <ul class="tags"><li>Teamwork</li><li>Events</li></ul>
+          </div>
+        </article>
+        <article class="card role reveal" style="--d:.16s">
+          <div class="avatar-sm">EF</div>
+          <div>
+            <h3>Role title</h3>
+            <p class="org">Organisation · 2023</p>
+            <ul>
+              <li>What you did, with one result you can point to.</li>
+              <li>A skill you gained.</li>
+            </ul>
+            <ul class="tags"><li>Volunteering</li></ul>
+          </div>
+        </article>
       </div>
     </section>
 
+    <!-- IMPACT -->
     <section>
       <div class="container">
-        <p class="eyebrow">Recognition</p>
-        <h2>Awards &amp; achievements</h2>
+        <div class="section-head reveal">
+          <p class="eyebrow">Impact</p>
+          <h2>The numbers behind the work</h2>
+          <p>Only use numbers you can back up.</p>
+        </div>
+        <div class="stat-grid">
+          <div class="card stat reveal"><strong data-count="500" data-suffix="+">500+</strong><span>People reached</span></div>
+          <div class="card stat reveal" style="--d:.08s"><strong data-count="12">12</strong><span>Events organised</span></div>
+          <div class="card stat reveal" style="--d:.16s"><strong data-count="30" data-suffix="+">30+</strong><span>Team members</span></div>
+          <div class="card stat reveal" style="--d:.24s"><strong data-count="3">3</strong><span>Awards</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Recognition</p>
+          <h2>Awards &amp; achievements</h2>
+        </div>
         <div class="grid">
-          <article class="card">
-            <h3>Award name</h3>
-            <p>Organiser · Year. One line on why you received it.</p>
-          </article>
-          <article class="card">
-            <h3>Dean's List</h3>
-            <p>Your university · Year. Add your result.</p>
-          </article>
-          <article class="card">
-            <h3>Competition or certificate</h3>
-            <p>Organiser · Year. One line on what it was for.</p>
-          </article>
+          <article class="card reveal"><span class="chip">2026</span><h3>Award name</h3><p>Organiser. One line on why you received it.</p></article>
+          <article class="card reveal" style="--d:.1s"><span class="chip">2025</span><h3>Dean's List</h3><p>Your university. Add your result.</p></article>
+          <article class="card reveal" style="--d:.2s"><span class="chip">2024</span><h3>Competition or certificate</h3><p>Organiser. One line on what it was for.</p></article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container"><p>© 2026 [Your Name]. Built with HTML, CSS and JavaScript.</p></div>
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© <span data-year>2026</span> [Your Name]. Built with HTML, CSS and JavaScript.</p>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
