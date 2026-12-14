@@ -2,35 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Projects · [Your Name]</title>
-  <meta name="description" content="Projects by [Your Name].">
+  <meta name="description" content="Projects by [Your Name], with the problem, approach and outcome of each.">
+  <meta name="theme-color" content="#060608">
+  <script>(function(){var d=document.documentElement,t=null;d.classList.add("js");try{t=localStorage.getItem("theme")}catch(e){}d.setAttribute("data-theme",t||"dark")})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html">[Your Name]</a>
-      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
-      <nav id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="contact.html">Contact</a>
-        <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="island">
+    <a class="brand" href="index.html"><span class="logo">YN</span><span>[Your Name]</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav id="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a class="cta" href="contact.html">Let's talk</a>
+      <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
+    </nav>
   </header>
 
-  <main>
+  <main id="main">
+    <div class="container page-hero">
+      <p class="eyebrow reveal">Projects</p>
+      <h1 class="reveal" style="--d:.08s">Not just ideas. <span class="gradient-text">Things you can open.</span></h1>
+      <p class="lead reveal" style="--d:.16s">Each project shows my role, the problem, how I approached it and what came out of it.</p>
+    </div>
+
     <section>
       <div class="container">
-        <p class="eyebrow">Projects</p>
-        <h2>Things I have built</h2>
-        <p>Tap a category to filter. Replace each card with your real project.</p>
-
-        <div class="filters">
+        <div class="filters reveal" role="group" aria-label="Filter projects">
           <button class="active" data-filter="all">All</button>
           <button data-filter="web">Web</button>
           <button data-filter="data">Data</button>
@@ -38,53 +48,71 @@
         </div>
 
         <div class="grid">
-          <article class="card" data-category="web">
-            <div class="thumb">Web</div>
+          <article class="card case reveal" data-category="web">
+            <span class="chip">Web</span>
             <h3>Website project</h3>
-            <p>Describe what it does, who it is for, and what you learned building it.</p>
+            <p>One sentence summary of what you built.</p>
+            <dl>
+              <div><dt>Role</dt><dd>What you were responsible for.</dd></div>
+              <div><dt>Problem</dt><dd>What needed solving, and for whom.</dd></div>
+              <div><dt>Approach</dt><dd>How you tackled it and the tools you used.</dd></div>
+              <div><dt>Outcome</dt><dd>The result, ideally with a number.</dd></div>
+            </dl>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
-              <a href="#" target="_blank" rel="noopener">Source code ↗</a>
-            </div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Live demo ↗</a><a href="#" target="_blank" rel="noopener">Source code ↗</a></div>
           </article>
 
-          <article class="card" data-category="data">
-            <div class="thumb">Data</div>
+          <article class="card case reveal" data-category="data" style="--d:.08s">
+            <span class="chip">Data</span>
             <h3>Data analysis project</h3>
-            <p>Describe the question you asked, the data you used, and what you found.</p>
+            <p>One sentence summary of the question you explored.</p>
+            <dl>
+              <div><dt>Role</dt><dd>What you were responsible for.</dd></div>
+              <div><dt>Problem</dt><dd>The question you wanted to answer.</dd></div>
+              <div><dt>Approach</dt><dd>The data, method and tools you used.</dd></div>
+              <div><dt>Outcome</dt><dd>What you found and what it means.</dd></div>
+            </dl>
             <ul class="tags"><li>Excel</li><li>Charts</li></ul>
-            <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">View report ↗</a>
-            </div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">View report ↗</a></div>
           </article>
 
-          <article class="card" data-category="design">
-            <div class="thumb">Design</div>
+          <article class="card case reveal" data-category="design" style="--d:.16s">
+            <span class="chip">Design</span>
             <h3>Design project</h3>
-            <p>Describe the poster, logo, or campaign and the message behind it.</p>
+            <p>One sentence summary of the poster, logo or campaign.</p>
+            <dl>
+              <div><dt>Role</dt><dd>What you were responsible for.</dd></div>
+              <div><dt>Problem</dt><dd>The message or audience you designed for.</dd></div>
+              <div><dt>Approach</dt><dd>Your design process and tools.</dd></div>
+              <div><dt>Outcome</dt><dd>Where it was used and how it performed.</dd></div>
+            </dl>
             <ul class="tags"><li>Canva</li><li>Poster</li></ul>
-            <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">View design ↗</a>
-            </div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">View design ↗</a></div>
           </article>
 
-          <article class="card" data-category="web">
-            <div class="thumb">Web</div>
+          <article class="card case reveal" data-category="web" style="--d:.24s">
+            <span class="chip">Web</span>
             <h3>Another website</h3>
-            <p>Add as many projects as you like by copying one card block.</p>
+            <p>Copy any card block to add more projects.</p>
+            <dl>
+              <div><dt>Role</dt><dd>What you were responsible for.</dd></div>
+              <div><dt>Problem</dt><dd>What needed solving.</dd></div>
+              <div><dt>Approach</dt><dd>How you tackled it.</dd></div>
+              <div><dt>Outcome</dt><dd>The result.</dd></div>
+            </dl>
             <ul class="tags"><li>Responsive</li><li>Dark mode</li></ul>
-            <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
-            </div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Live demo ↗</a></div>
           </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container"><p>© 2026 [Your Name]. Built with HTML, CSS and JavaScript.</p></div>
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© <span data-year>2026</span> [Your Name]. Built with HTML, CSS and JavaScript.</p>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
