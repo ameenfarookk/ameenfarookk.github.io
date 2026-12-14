@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · [Your Name]</title>
+  <meta name="description" content="Projects by [Your Name].">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">[Your Name]</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-btn" aria-label="Toggle light and dark theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I have built</h2>
+        <p>Tap a category to filter. Replace each card with your real project.</p>
+
+        <div class="filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="web">Web</button>
+          <button data-filter="data">Data</button>
+          <button data-filter="design">Design</button>
+        </div>
+
+        <div class="grid">
+          <article class="card" data-category="web">
+            <div class="thumb">Web</div>
+            <h3>Website project</h3>
+            <p>Describe what it does, who it is for, and what you learned building it.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+              <a href="#" target="_blank" rel="noopener">Source code ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="data">
+            <div class="thumb">Data</div>
+            <h3>Data analysis project</h3>
+            <p>Describe the question you asked, the data you used, and what you found.</p>
+            <ul class="tags"><li>Excel</li><li>Charts</li></ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">View report ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="design">
+            <div class="thumb">Design</div>
+            <h3>Design project</h3>
+            <p>Describe the poster, logo, or campaign and the message behind it.</p>
+            <ul class="tags"><li>Canva</li><li>Poster</li></ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">View design ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="web">
+            <div class="thumb">Web</div>
+            <h3>Another website</h3>
+            <p>Add as many projects as you like by copying one card block.</p>
+            <ul class="tags"><li>Responsive</li><li>Dark mode</li></ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container"><p>© 2026 [Your Name]. Built with HTML, CSS and JavaScript.</p></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
